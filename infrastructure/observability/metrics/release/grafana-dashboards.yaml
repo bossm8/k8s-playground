@@ -135,7 +135,9 @@ grafana:
         revision: 36
       apcups:
         gnetId: 21119
-        datasource: Prometheus
+        datasource:
+        - name: DS_PROMETHEUS
+          value: Prometheus
         revision: 1
       # smartctl-exporter:
       #   gnetId: 22381
