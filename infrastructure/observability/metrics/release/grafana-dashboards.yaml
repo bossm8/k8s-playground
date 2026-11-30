@@ -133,6 +133,10 @@ grafana:
         gnetId: 1860
         datasource: Prometheus
         revision: 36
+      apcups:
+        gentId: 21119
+        datasource: Prometheus
+        revision: 1
       # smartctl-exporter:
       #   gnetId: 22381
       #   datasource:
