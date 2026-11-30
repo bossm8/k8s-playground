@@ -134,7 +134,7 @@ grafana:
         datasource: Prometheus
         revision: 36
       apcups:
-        gentId: 21119
+        gnetId: 21119
         datasource: Prometheus
         revision: 1
       # smartctl-exporter:
