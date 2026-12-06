@@ -11,8 +11,8 @@ spec:
     operation: copy
   url: oci://ghcr.io/prometheus-community/charts/kube-prometheus-stack
   ref:
-    tag: "88.5.3"
-    digest: "sha256:b24c0c53fd248e56b08db04569068284909db13432a5556b65907c3372f466db"
+    tag: "88.6.5"
+    digest: "sha256:6d1ebbcdd48c63658a5da23bcf11a9f048d19b2909f22017cfa6a9cbf4d5aff9"
 ---
 apiVersion: helm.toolkit.fluxcd.io/v2
 kind: HelmRelease
