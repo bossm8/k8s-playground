@@ -11,8 +11,8 @@ spec:
     operation: copy
   url: oci://ghcr.io/grafana-community/helm-charts/loki
   ref:
-    tag: "18.11.0"
-    digest: "sha256:9739e0d6f9adbade3a471c43cdb35e6db636e22497fc12e771071c1a5f6ff245"
+    tag: "18.17.1"
+    digest: "sha256:f7a952f001f5ab47e3d35c3793b96e523018cbef2d167f97cb0c762303d3e37f"
 ---
 apiVersion: helm.toolkit.fluxcd.io/v2
 kind: HelmRelease
