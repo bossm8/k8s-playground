@@ -11,8 +11,8 @@ spec:
     operation: copy
   url: oci://ghcr.io/kyverno/charts/kyverno-policies
   ref:
-    tag: "3.9.0"
-    digest: "sha256:90579610a9d91664ffac8d6467841d12e697e40df6690221687b952b146c766a"
+    tag: "3.10.0"
+    digest: "sha256:ed0ffd21f9b33be50fcdc03a5574fc301edfc8c05c10e676db5323fa670df0e3"
 ---
 apiVersion: helm.toolkit.fluxcd.io/v2
 kind: HelmRelease
